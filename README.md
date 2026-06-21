@@ -36,6 +36,7 @@ Hallazgos del EDA:
 ├── grupo9_parcial.ipynb      # Notebook principal (código + interpretación por celda)
 ├── Informe_Grupo9_Parcial2.md # Informe escrito del trabajo
 ├── Guia_Defensa_Oral_Grupo9.md # Guía para presentar y responder preguntas
+├── Speech_Exposicion_Grupo9.md  # Guión para exposición oral
 ├── Tabla_GDP_1parcial.xlsx   # Datos fuente
 ├── tabla_metricas.csv        # Métricas exportadas de los modelos
 ├── requirements.txt          # Dependencias Python
